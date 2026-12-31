@@ -1,0 +1,16 @@
+ArchNativeViewer 第三方开源许可说明
+====================================
+
+本软件使用以下开源组件：
+
+1. ACadSharp (MIT License)
+   Copyright (c) 2020-2026 ACadSharp Contributors
+   https://github.com/DomCR/ACadSharp
+
+2. SkiaSharp (MIT License)
+   Copyright (c) 2015-2026 Xamarin Inc., Microsoft Corporation
+   https://github.com/mono/SkiaSharp
+
+3. .NET Runtime & WPF (MIT License)
+   Copyright (c) .NET Foundation and Contributors
+   https://github.com/dotnet/runtime

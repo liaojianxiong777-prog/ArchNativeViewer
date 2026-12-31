@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>ArchNativeViewer</AssemblyName>
+    <ApplicationTitle>天正原生 CAD 查看器</ApplicationTitle>
+    <ApplicationIcon>..\..\assets\arch_viewer.ico</ApplicationIcon>
+    <Version>1.1.0</Version>
+    <AssemblyVersion>1.1.0.0</AssemblyVersion>
+    <FileVersion>1.1.0.0</FileVersion>
+    <Product>ArchNativeViewer 原生天正建筑 CAD 查看器</Product>
+    <Company>ArchNativeViewer</Company>
+    <Description>独立零依赖原生天正建筑 CAD 查看器（支持 DWG/DXF 与天正 T8/T20 V3-V11+ 原生直读及大地坐标总图）</Description>
+    <Copyright>Copyright (c) 2026 ArchNativeViewer</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="..\..\assets\arch_viewer.ico" Link="Assets\arch_viewer.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ArchNativeViewer.Core\ArchNativeViewer.Core.csproj" />
+  </ItemGroup>
+</Project>

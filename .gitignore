@@ -1,0 +1,36 @@
+# .NET / Visual Studio build outputs
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+
+# Published executables, installers, and staging tools (distributed via GitHub Releases)
+publish/
+release/
+installer/staging/
+installer/.tools/
+
+# Local private verification renders & CAD files
+docs/verification/
+*.dwg
+*.dxf
+*.anvcache
+
+# Exclude upstream ACadSharp sample CAD files, docs, and test suites to keep repo lean
+third_party/ACadSharp/samples/
+third_party/ACadSharp/reference/
+third_party/ACadSharp/docs/
+third_party/ACadSharp/.github/
+third_party/ACadSharp/github.env
+third_party/ACadSharp/src/ACadSharp.Tests/
+third_party/ACadSharp/src/ACadSharp.Examples/
+third_party/ACadSharp/src/ACadSharp.sln
+
+# OS junk
+Thumbs.db
+Desktop.ini
+.DS_Store
